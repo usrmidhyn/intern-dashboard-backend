@@ -1,0 +1,13 @@
+{
+  "intern": {
+    "name": "Middy",
+    "referralCode": "middy2025",
+    "totalDonations": 3200,
+    "rewards": ["Bronze Badge", "Custom T-Shirt", "Access to Meetup"]
+  },
+  "leaderboard": [
+    { "id": 1, "name": "Middy", "donations": 3200 },
+    { "id": 2, "name": "Alex", "donations": 2500 },
+    { "id": 3, "name": "Riya", "donations": 2100 }
+  ]
+}
